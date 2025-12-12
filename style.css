@@ -1,0 +1,96 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f3f4f7;
+}
+
+.wrapper {
+    width: 90%;
+    max-width: 1100px;
+    height: 650px;
+    margin: 5vh auto;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.left-box {
+    width: 40%;
+    background: blue;
+    padding: 30px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.profile-dp {
+    background: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 18px;
+    display: flex;
+    gap: 15px;
+    backdrop-filter: blur(5px);
+    transition: 0.3s ease;
+}
+
+
+.profile-dp img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+
+.right-box {
+    width: 60%;
+    padding: 50px 70px;
+    background: #ffffff;
+}
+
+.right-box h2 {
+    margin-bottom: 10px;
+}
+
+form input {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #cfd3d8;
+    outline: none;
+    transition: 0.25s;
+    font-size: 15px;
+}
+
+ 
+
+.inline-inputs {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background:blue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+button:hover{
+    background: #cfd3d8;
+}
